@@ -105,7 +105,7 @@ redirect_from:
 
 # Service
 - Journal Reviewer for Pattern Recognition, Pattern Recognition Letters
-- Conference Reviewer for ICASSP, NeurIPS
+- Conference Reviewer for ICASSP 2027, NeurIPS 2026
 <hr style="border: 0.5px solid #ddd; margin: 10px 0;">
 
 # Honors and Awards
