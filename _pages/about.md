@@ -104,7 +104,7 @@ redirect_from:
 <hr style="border: 0.5px solid #ddd; margin: 10px 0;">
 
 # Service
-- Journal Reviewer for Pattern Recognition, Pattern Recognition Letters
+- Journal Reviewer for Pattern Recognition, Pattern Recognition Letters, ACM TOMM
 - Conference Reviewer for ICASSP 2027, NeurIPS 2026
 <hr style="border: 0.5px solid #ddd; margin: 10px 0;">
 
